@@ -1,0 +1,29 @@
+ Quiz Application – Project Documentation
+
+ 1. Project Overview
+The Quiz Application is a Java-based console application that allows users to answer multiple-choice questions and view their final scores.
+
+ 2. Technologies Used
+- Java
+- Eclipse IDE
+- Scanner Class
+
+3. Features
+- Displays five multiple-choice questions.
+- Provides four options for each question.
+- Checks user answers.
+- Calculates the total score.
+- Displays performance feedback.
+
+ 4. Project File
+- QuizApplication.java
+
+ 5. Java Concepts Used
+- Arrays
+- Loops
+- If-else statements
+- Scanner class
+- String handling
+
+ 6. Conclusion
+This project demonstrates basic Java programming concepts through an interactive quiz application.
